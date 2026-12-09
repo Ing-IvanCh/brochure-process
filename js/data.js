@@ -2376,9 +2376,9 @@ window.NODES = [
   "kicker": "Engineering & Service, todos los niveles",
   "desc": "Acompañamos todos los niveles: servicios de campo, ingeniería de detalle, automatización, instrumentación, modelamiento y consultoría.",
   "icons": [
-   "image75.jpg",
-   "image76.jpg",
-   "image77.jpg"
+   "srv-equipo.webp",
+   "srv-campo.webp",
+   "srv-modelamiento.webp"
   ]
  },
  {
@@ -2387,7 +2387,7 @@ window.NODES = [
   "title": "Servicios de campo e ingeniería de detalle",
   "parent": "ingenieria-y-servicios",
   "children": [],
-  "img": "image75.jpg",
+  "img": "srv-campo.webp",
   "groups": [
    {
     "h": "Servicios de campo de instrumentación",
@@ -2419,7 +2419,7 @@ window.NODES = [
    "migracion-e-integracion-de-plc"
   ],
   "desc": "Desde el diseño hasta el mantenimiento de sistemas de control, incluida la migración de PLC obsoletos.",
-  "hero": "image55.jpg"
+  "hero": "srv-automatizacion.webp"
  },
  {
   "id": "soluciones-de-automatizacion",
@@ -2427,7 +2427,7 @@ window.NODES = [
   "title": "Soluciones de automatización",
   "parent": "automatizacion",
   "children": [],
-  "img": "image13.jpg",
+  "img": "srv-tablero-plc.webp",
   "groups": [
    {
     "h": "Lo que hacemos",
@@ -2465,7 +2465,7 @@ window.NODES = [
   "title": "Migración e integración de PLC",
   "parent": "automatizacion",
   "children": [],
-  "img": "image78.png",
+  "img": "srv-migracion-plc.webp",
   "groups": [
    {
     "h": "Problemas de un PLC obsoleto",
@@ -2529,7 +2529,8 @@ window.NODES = [
     ]
    }
   ],
-  "layout": "spec"
+  "layout": "spec",
+  "img": "srv-instrumentacion.webp"
  },
  {
   "id": "modelamiento-simulacion-y-consultoria",
@@ -2537,7 +2538,7 @@ window.NODES = [
   "title": "Modelamiento, simulación y consultoría",
   "parent": "ingenieria-y-servicios",
   "children": [],
-  "img": "image77.jpg",
+  "img": "srv-modelamiento.webp",
   "groups": [
    {
     "h": "Modelamiento y simulación",

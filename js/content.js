@@ -26,6 +26,14 @@ window.PLANT = [
   { id: "dnv-synergi", x: 1150, y: 520, es: "Ducto y red de distribución", en: "Pipeline and distribution network" }
 ];
 
+// Logos de clientes para la tira animada (archivos en img/clientes/)
+window.CLIENTS = [
+  ["ecopetrol.png", "Ecopetrol"], ["geopark.svg", "GeoPark"], ["hocol.png", "Hocol"], ["grantierra.svg", "Gran Tierra Energy"],
+  ["ab-proyectos.png", "AB Proyectos S.A."], ["hidrocasanare.png", "Hidrocasanare"], ["cenit.png", "Cenit"], ["celsia.svg", "Celsia"],
+  ["vestolit.svg", "Vestolit"], ["softys.png", "Softys"], ["esenttia.webp", "Esenttia"], ["parex.svg", "Parex Resources"],
+  ["enel.svg", "Enel Codensa"], ["ocensa.svg", "Ocensa"], ["osinergmin.png", "Osinergmin"], ["calidda.png", "Cálidda"], ["worley.png", "Worley"]
+];
+
 window.OFFICES = [
   { city: "Bogotá", country: { es: "Colombia", en: "Colombia" }, addr: "Cra. 70B N.º 105-56", q: "Carrera 70B 105-56 Bogotá Colombia", lat: 4.70, lon: -74.08 },
   { city: "Lima", country: { es: "Perú", en: "Peru" }, addr: "Calle José Olaya 129, Of. 1101", q: "Calle José Olaya 129 Miraflores Lima Peru", lat: -12.12, lon: -77.03 },

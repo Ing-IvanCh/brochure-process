@@ -120,8 +120,8 @@ function home() {
 
   <section class="band"><div class="wrap"><h2>${esc(t.timeT)}</h2><div class="tl" id="tl"><span class="fill"></span>${t.time.map(e => `<div class="ev"><b>${esc(e[0])}</b><p>${esc(e[1])}</p></div>`).join('')}</div></div></section>
 
-  <section class="band alt"><div class="wrap two"><div><h2>${esc(t.clientsT)}</h2>${t.clientsP.map(p => `<p class="lead">${esc(p)}</p>`).join('')}</div>
-    <div class="logos"><img src="img/image6.jpg" alt="${esc(t.clientsT)}" loading="lazy"></div></div></section>
+  <section class="band alt clients"><div class="wrap"><h2>${esc(t.clientsT)}</h2>${t.clientsP.map(p => `<p class="lead">${esc(p)}</p>`).join('')}</div>
+    ${marquee()}</section>
 
   <section class="band"><div class="wrap two" style="align-items:start"><div><h2>${esc(t.brandsT)}</h2><div class="brands">${t.brands.map(b => `<div><b>${esc(b[0])}</b><span>${esc(b[1])}</span></div>`).join('')}</div></div>
     <div><h2>${esc(t.certT)}</h2><div class="grid3">${t.certs.map(c => `<div class="card cert"><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')}</div>
@@ -143,6 +143,10 @@ function home() {
     <div class="map">${mapSVG()}</div></div></div></section>
 
   <section class="band alt" id="contacto"><div class="wrap" style="max-width:860px"><h2>${esc(t.formT)}</h2><p class="lead">${esc(t.formP)}</p>${formHTML()}</div></section>`;
+}
+function marquee() {
+  const row = (hidden) => `<ul class="mq-row"${hidden ? ' aria-hidden="true"' : ''}>${window.CLIENTS.map(([f, name]) => `<li><img src="img/clientes/${esc(f)}" alt="${hidden ? '' : esc(name)}" title="${esc(name)}"></li>`).join('')}</ul>`;
+  return `<div class="mq" role="region" aria-label="${esc(T().clientsT)}"><div class="mq-track">${row(false)}${row(true)}</div></div>`;
 }
 function videoCard(n, yt, bare) {
   const th = thumb(n);
