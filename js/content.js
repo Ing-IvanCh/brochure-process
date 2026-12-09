@@ -31,7 +31,7 @@ window.CLIENTS = [
   ["ecopetrol.png", "Ecopetrol"], ["geopark.svg", "GeoPark"], ["hocol.png", "Hocol"], ["grantierra.svg", "Gran Tierra Energy"],
   ["ab-proyectos.png", "AB Proyectos S.A."], ["hidrocasanare.png", "Hidrocasanare"], ["cenit.png", "Cenit"], ["celsia.svg", "Celsia"],
   ["vestolit.svg", "Vestolit"], ["softys.png", "Softys"], ["esenttia.webp", "Esenttia"], ["parex.svg", "Parex Resources"],
-  ["enel.svg", "Enel Codensa"], ["ocensa.svg", "Ocensa"], ["osinergmin.png", "Osinergmin"], ["calidda.png", "Cálidda"], ["worley.png", "Worley"]
+  ["enel.svg", "Enel Codensa"], ["ocensa.svg", "Ocensa"], ["osinergmin.png", "Osinergmin"], ["calidda.png", "Cálidda"], ["surenergy.png", "SurEnergy"], ["worley.png", "Worley"]
 ];
 
 window.OFFICES = [
