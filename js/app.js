@@ -120,8 +120,7 @@ function home() {
 
   <section class="band"><div class="wrap"><h2>${esc(t.timeT)}</h2><div class="tl" id="tl"><span class="fill"></span>${t.time.map(e => `<div class="ev"><b>${esc(e[0])}</b><p>${esc(e[1])}</p></div>`).join('')}</div></div></section>
 
-  <section class="band alt clients"><div class="wrap"><h2>${esc(t.clientsT)}</h2>${t.clientsP.map(p => `<p class="lead">${esc(p)}</p>`).join('')}</div>
-    ${marquee()}</section>
+  <section class="clients"><h2 class="clients-t">${esc(t.clientsT)}</h2>${marquee()}</section>
 
   <section class="band"><div class="wrap two" style="align-items:start"><div><h2>${esc(t.brandsT)}</h2><div class="brands">${t.brands.map(b => `<div><b>${esc(b[0])}</b><span>${esc(b[1])}</span></div>`).join('')}</div></div>
     <div><h2>${esc(t.certT)}</h2><div class="grid3">${t.certs.map(c => `<div class="card cert"><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')}</div>
