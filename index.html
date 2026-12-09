@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Solutions · Brochure 2026</title>
+<meta name="claude:search" content="Brochure interactivo de una empresa de automatización industrial con catálogo navegable por niveles de una pirámide de automatización. El visitante explora productos de instrumentación, control y software, recorre una planta ilustrada con puntos clicables, ve videos y pide cotizaciones. Diseño azul marino con fichas técnicas en pestañas, buscador y versión en inglés.">
+<meta name="description" content="Process Solutions: automatización, medición y optimización para la industria de procesos. Bogotá, Lima y Miami.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#inicio" aria-label="Process Solutions, inicio"><img class="lb" src="img/image1.png" alt="Process Solutions"><img class="lw" src="img/image3.png" alt=""></a>
+    <nav class="main" id="nav"></nav>
+    <div class="srch">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" aria-label="Buscar">
+      <div class="res" id="res" role="listbox"></div>
+    </div>
+    <button class="lang" id="lang" aria-label="Cambiar idioma">EN</button>
+    <button class="burger" id="burger" aria-label="Menú"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<div class="ponly" id="phead"></div>
+<main id="view"><section class="band"><div class="wrap"><h1>Process Solutions</h1><p>Cargando…</p></div></section></main>
+<div class="ponly" id="pfoot"></div>
+
+<footer><div class="wrap"><img src="img/image3.png" alt="Process Solutions"><span id="foot"></span></div></footer>
+
+<div class="fab" id="fab"></div>
+
+<div class="modal" id="mShare" role="dialog" aria-modal="true"><div class="mbox"><button class="x" data-close aria-label="Cerrar">×</button><h3 id="shT"></h3><p id="shP" style="color:var(--ink2)"></p><div id="shQ"></div><input id="shU" readonly><div class="acts" style="justify-content:center"><button class="btn pri sm" id="shC"></button></div></div></div>
+<div class="modal" id="mImg" role="dialog" aria-modal="true"><button class="x" data-close aria-label="Cerrar" style="z-index:2;top:16px;right:16px">×</button><div class="lb" id="lb"><img id="lbI" alt=""></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/data.js"></script>
+<script src="js/data-en.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
