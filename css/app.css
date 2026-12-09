@@ -130,7 +130,20 @@ nav.main a:hover,nav.main a.on{color:var(--ink);background:var(--bg2)}
 .steps .card{counter-increment:s}
 .steps .card::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--blue);color:#fff;font-family:Montserrat;font-weight:800;font-size:20px;margin-bottom:14px}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
-.logos{background:#fff;border-radius:14px;padding:10px}
+/* client logo strip: two identical rows scroll left forever; pauses on hover */
+.clients{background:#fff;padding:56px 0 64px;border-bottom:1px solid #e3e6ec}
+.clients-t{margin:0 0 34px;padding:0 16px;text-align:center;font:600 15px/1.4 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7a7f87}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq 60s linear infinite}
+.mq:hover .mq-track,.mq:focus-within .mq-track{animation-play-state:paused}
+.mq-row{display:flex;align-items:center;gap:64px;margin:0;padding:0 32px;list-style:none}
+.mq-row li{flex:none;height:70px;display:flex;align-items:center}
+.mq-row img{display:block;height:auto;max-height:64px;max-width:170px;object-fit:contain;filter:grayscale(1) contrast(1.25);opacity:.72;mix-blend-mode:multiply;transition:filter .3s,opacity .3s}
+.mq-row img[src*="enel"]{max-height:46px}
+.mq-row li:hover img{filter:none;opacity:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:600px){.clients{padding:40px 0 44px}.clients-t{font-size:13px;margin-bottom:24px}.mq-row{gap:40px;padding:0 20px}.mq-row li{height:54px}.mq-row img{max-height:48px;max-width:130px}.mq-track{animation-duration:45s}}
+@media(prefers-reduced-motion:reduce){.mq{-webkit-mask-image:none;mask-image:none}.mq-track{animation:none;width:auto}.mq-row{flex-wrap:wrap;justify-content:center}.mq-row[aria-hidden]{display:none}}
 
 /* plant */
 .plant{position:relative;border-radius:16px;overflow:hidden;background:#dfeaf7;border:1px solid var(--line)}
