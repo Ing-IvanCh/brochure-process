@@ -28,7 +28,7 @@ const SECTIONS = ['inicio', 'soluciones', 'planta', 'videos', 'sedes', 'contacto
 function chrome() {
   document.documentElement.lang = lang;
   $('#nav').innerHTML = T().nav.map((l, i) => `<a href="#${SECTIONS[i]}">${esc(l)}</a>`).join('');
-  $('#q').placeholder = T().search;
+  $('#q').placeholder = matchMedia('(max-width:560px)').matches ? T().searchShort : T().search;
   $('#lang').textContent = T().lang;
   $('#foot').textContent = T().foot + ' · ' + C.email;
   const wa = C.whatsapp ? `<a class="wa" href="https://wa.me/${esc(C.whatsapp)}" target="_blank" rel="noopener" aria-label="${T().wa}">${ICON.wa}</a>` : '';

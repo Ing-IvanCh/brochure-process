@@ -43,7 +43,7 @@ window.OFFICES = [
 window.TXT = {
   es: {
     nav: ["Inicio", "Soluciones", "Planta", "Videos", "Sedes", "Contacto"],
-    search: "Buscar producto, norma o variable…", searchNone: "Sin resultados para", lang: "EN",
+    search: "Buscar producto, norma o variable…", searchShort: "Buscar…", searchNone: "Sin resultados para", lang: "EN",
     heroK: "Presentación general 2026 · Bogotá, Perú y Miami",
     heroT: "Automatización, medición y optimización",
     heroP: "Integramos su planta por niveles: del proceso y el instrumento hasta la nube. Toque un nivel para ver sus soluciones.",
@@ -81,7 +81,7 @@ window.TXT = {
   },
   en: {
     nav: ["Home", "Solutions", "Plant", "Videos", "Offices", "Contact"],
-    search: "Search a product, standard or variable…", searchNone: "No results for", lang: "ES",
+    search: "Search a product, standard or variable…", searchShort: "Search…", searchNone: "No results for", lang: "ES",
     heroK: "Company overview 2026 · Bogotá, Peru and Miami",
     heroT: "Automation, measurement and optimization",
     heroP: "We integrate your plant level by level: from the process and the instrument up to the cloud. Tap a level to see its solutions.",
