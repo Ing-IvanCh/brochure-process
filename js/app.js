@@ -293,6 +293,28 @@ function share() {
 function openModal(s) { const m = $(s); m.classList.add('open'); const b = $('.x', m); b && b.focus(); }
 function closeModals() { $$('.modal.open').forEach(m => m.classList.remove('open')); $('#lb').classList.remove('zoomed'); }
 
+// A product cut-out has white or transparent corners and should sit whole on its white box; a photo has
+// coloured corners and should fill the box instead of floating inside a white frame. Decide from the pixels.
+const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+document.addEventListener('load', e => {
+  const im = e.target;
+  if (im.tagName !== 'IMG' || !im.matches('.kid .ki img, .pimg img, .gcards .card img')) return;
+  try {
+    probe.canvas.width = probe.canvas.height = 20;
+    probe.clearRect(0, 0, 20, 20);
+    probe.drawImage(im, 0, 0, 20, 20);
+    const d = probe.getImageData(0, 0, 20, 20).data;
+    const plain = [[0, 0], [19, 0], [0, 19], [19, 19], [10, 0], [10, 19]].filter(([x, y]) => {
+      const i = (y * 20 + x) * 4;
+      return d[i + 3] < 40 || Math.min(d[i], d[i + 1], d[i + 2]) > 228;
+    }).length;
+    // software screenshots have busy corners but must never be cropped
+    const photo = plain < 4 && !/image62\./.test(im.src);
+    im.classList.toggle('photo', photo);
+    const box = im.closest('.pimg'); if (box) box.classList.toggle('photo', photo);
+  } catch (_) { /* unreadable image: keep the safe "contain" look */ }
+}, true);
+
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-lvl],[data-go],.hs,[data-tab],[data-zoom],[data-act],[data-quote],.vbox,[data-close],#shC,#lb,#lang,#burger');
   if (!el) { if (!e.target.closest('.tip')) $('#tip')?.classList.remove('open'); if (!e.target.closest('.srch')) $('#res').classList.remove('open'); return; }
