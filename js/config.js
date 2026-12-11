@@ -17,10 +17,10 @@ window.CONFIG = {
 
   // Videos por ficha (id de la ficha -> id de YouTube). Cambie o agregue los que quiera.
   videos: {
-    "experion-lx-sistema-de-control-distribuido": "QBhJEiby46Y",
-    "controledge-plc": "wWxJlPUqdj4",
+    "experion-lx-sistema-de-control-distribuido": "roL1u2i43jw",
+    "controledge-plc": "oVx0Bh9NOac",
     "controledge-rtu": "YT-EhDVl_QA",
-    "hc900-control-de-proceso-y-seguridad-sil-2": "gLV4HgLiDvA",
+    "hc900-control-de-proceso-y-seguridad-sil-2": "OcLdnbid7Qo",
     "bombas-de-disco-discflo": "B0Haj0BBtvQ",
     "sensores-versatilis-para-equipos-rotativos": "Ci0PHVyjkb8"
   }
