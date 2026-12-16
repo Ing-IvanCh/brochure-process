@@ -124,22 +124,24 @@ function home() {
   return `<section class="hero band" id="inicio"><div class="wrap">
     <div><div class="k">${esc(t.heroK)}</div><h1>${esc(t.heroT)}</h1><p>${esc(t.heroP)}</p>
     <div class="cta"><a class="btn pri" href="#contacto">${esc(t.heroCta)}</a><a class="btn" href="#planta">${esc(t.heroCta2)}</a></div></div>
-    <div id="soluciones">${pyramidHTML()}</div></div></section>
-
-  <section class="band"><div class="wrap"><div class="stats" id="stats">${t.stats.map(s => `<div class="stat"><b data-n="${s[0]}">${s[0]}</b><span>${esc(s[1])}</span></div>`).join('')}</div></div></section>
+    <div class="stats" id="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))">${t.stats.map(s => `<div class="stat"><b data-n="${s[0]}">${s[0]}</b><span>${esc(s[1])}</span></div>`).join('')}</div></div></section>
 
   <section class="band alt"><div class="wrap two"><div><h2>${esc(t.valueT)}</h2><ul class="vlist">${t.value.map(v => `<li>${esc(v)}</li>`).join('')}</ul></div>
     <div class="photo"><img src="img/image5.jpg" alt="" loading="lazy"></div></div></section>
 
   <section class="band"><div class="wrap"><h2>${esc(t.timeT)}</h2><div class="tl" id="tl"><span class="fill"></span>${t.time.map(e => `<div class="ev"><b>${esc(e[0])}</b><p>${esc(e[1])}</p></div>`).join('')}</div></div></section>
 
-  <section class="clients"><h2 class="clients-t">${esc(t.clientsT)}</h2>${marquee()}</section>
-
-  <section class="band"><div class="wrap two" style="align-items:start"><div><h2>${esc(t.brandsT)}</h2><div class="brands">${t.brands.map(b => `<div><b>${esc(b[0])}</b><span>${esc(b[1])}</span></div>`).join('')}</div></div>
+  <section class="band alt"><div class="wrap two" style="align-items:start"><div><h2>${esc(t.brandsT)}</h2><div class="brands">${t.brands.map(b => `<div><b>${esc(b[0])}</b><span>${esc(b[1])}</span></div>`).join('')}</div></div>
     <div><h2>${esc(t.certT)}</h2><div class="grid3">${t.certs.map(c => `<div class="card cert"><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')}</div>
     <div class="partner card"><img src="img/image7.png" alt="Honeywell Platinum Channel Partner" loading="lazy"><div><h3>${esc(t.partnerT)}</h3><p>${esc(t.partnerP)}</p></div></div></div></div></section>
 
+  <section class="clients"><h2 class="clients-t">${esc(t.clientsT)}</h2>${marquee()}</section>
+
   <section class="band alt"><div class="wrap"><h2>${esc(t.howT)}</h2><div class="steps">${t.how.map(s => `<div class="card"><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div></div></section>
+
+  <section class="hero band" id="soluciones"><div class="wrap">
+    <div><h2>${esc(t.pyrT)}</h2><p>${esc(t.pyrP)}</p></div>
+    <div>${pyramidHTML()}</div></div></section>
 
   <section class="band" id="planta"><div class="wrap"><h2>${esc(t.plantT)}</h2><p class="lead">${esc(t.plantP)}</p>
     <div class="plant" id="plant">${plantSVG()}${window.PLANT.map((p, i) => `<button class="hs" style="left:${p.x / 12}%;top:${p.y / 6}%" data-i="${i}" aria-label="${esc(p[lang])}">${i + 1}</button>`).join('')}<div class="tip" id="tip"></div></div>
